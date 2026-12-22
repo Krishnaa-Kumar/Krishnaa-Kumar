@@ -1,68 +1,28 @@
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=krishnaa-kumar&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F156588205%3Fu%3Da14cb2d9f2ee5002d2a0a18d31d5dd4d8b2c0bac%26v%3D4" alt="krishnaa-kumar hero visual" />
-</p>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=krishnaa-kumar"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=krishnaa-kumar&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=krishnaa-kumar&mode=dark&v=2026-11-11" width="100%" alt="Krishna's code pet" />
+</picture></a>
 
-<p align="center"><b>Krishna</b> · Frontend or full-stack engineer<br/><sub>Cybersecurity student at Chandigarh Engineering College, CGC Landran | Interested in security research, software testing, and front-end development. Team X earn</sub></p>
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-<p align="center"><a href="https://github.com/krishnaa-kumar">GitHub</a></p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=krishnaa-kumar&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=krishnaa-kumar&mode=dark&v=2026-11-11" width="100%" alt="About Krishna: Cybersecurity student at Chandigarh Engineering College, CGC Landran | Interested in security research, software testing, and front-end development. Team X earn" />
+</picture>
 
-<details open>
-<summary><b>📌 Top projects</b></summary>
-<br/>
+<a href="https://github.com/Krishnaa-Kumar/Arrow-Game"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=krishnaa-kumar&i=0&r=Arrow-Game&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=krishnaa-kumar&i=0&r=Arrow-Game&mode=dark&v=2026-11-11" width="49%" alt="Arrow-Game: " /></picture></a> <a href="https://github.com/Krishnaa-Kumar/Metamorphism-Login"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=krishnaa-kumar&i=1&r=Metamorphism-Login&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=krishnaa-kumar&i=1&r=Metamorphism-Login&mode=dark&v=2026-11-11" width="49%" alt="Metamorphism-Login: " /></picture></a>
+<a href="https://github.com/Krishnaa-Kumar/password-shower"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=krishnaa-kumar&i=2&r=password-shower&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=krishnaa-kumar&i=2&r=password-shower&mode=dark&v=2026-11-11" width="49%" alt="password-shower: " /></picture></a> <a href="https://github.com/Krishnaa-Kumar/Portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=krishnaa-kumar&i=3&r=Portfolio&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=krishnaa-kumar&i=3&r=Portfolio&mode=dark&v=2026-11-11" width="49%" alt="Portfolio: " /></picture></a>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=krishnaa-kumar&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F156588205%3Fu%3Da14cb2d9f2ee5002d2a0a18d31d5dd4d8b2c0bac%26v%3D4" alt="krishnaa-kumar projects visual" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=krishnaa-kumar&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=krishnaa-kumar&mode=dark&v=2026-11-11" width="100%" alt="Languages: HTML, Python, JavaScript, CSS" />
+</picture>
 
-- [Arrow-Game](https://github.com/Krishnaa-Kumar/Arrow-Game) · ★ 0
-- [Metamorphism-Login](https://github.com/Krishnaa-Kumar/Metamorphism-Login) · ★ 0
-- [password-shower](https://github.com/Krishnaa-Kumar/password-shower) · ★ 0
-- [Portfolio](https://github.com/Krishnaa-Kumar/Portfolio) · ★ 0
-- [Proposal-Code](https://github.com/Krishnaa-Kumar/Proposal-Code) · ★ 0
-- [Engineering_Chemistry_Revision](https://github.com/Krishnaa-Kumar/Engineering_Chemistry_Revision) · ★ 0
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=krishnaa-kumar&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=krishnaa-kumar&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-</details>
+<a href="https://github.com/krishnaa-kumar">GitHub</a>
 
-<details>
-<summary><b>🧰 Stack</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=krishnaa-kumar&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F156588205%3Fu%3Da14cb2d9f2ee5002d2a0a18d31d5dd4d8b2c0bac%26v%3D4" alt="krishnaa-kumar stack visual" />
-</p>
-
-</details>
-
-<details>
-<summary><b>📊 By the numbers</b></summary>
-<br/>
-
-<b>16</b> public repositories, <b>0</b> stars, <b>77</b> contributions in the last year, a longest streak of <b>2</b> days and <b>1</b> followers.
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=krishnaa-kumar&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F156588205%3Fu%3Da14cb2d9f2ee5002d2a0a18d31d5dd4d8b2c0bac%26v%3D4" alt="krishnaa-kumar stats visual" />
-</p>
-
-</details>
-
-<details>
-<summary><b>🟩 Activity</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=krishnaa-kumar&theme=neon" alt="krishnaa-kumar contribution activity" />
-</p>
-
-</details>
-
-<details>
-<summary><b>👋 Say hello</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=krishnaa-kumar&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F156588205%3Fu%3Da14cb2d9f2ee5002d2a0a18d31d5dd4d8b2c0bac%26v%3D4" alt="krishnaa-kumar social visual" />
-</p>
-
-</details>
-
-<p align="center"><sub>Krishna · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=krishnaa-kumar">GitSkins</a></sub>
